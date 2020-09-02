@@ -5,3 +5,4 @@
 
 ### Post your work
 * Name -- [post title](post url)
+* Dan -- [People's Guide to AI Reading Blog post and exercise](https://shiffman.net/blog1/url)
