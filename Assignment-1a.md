@@ -8,3 +8,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Name -- [post title](post url)
 * Dan -- [People's Guide to AI Reading Blog post and exercise](https://shiffman.net/blog1/url)
 * Eric Ding -- [Knights of the Square Table](https://knightsofthesquaretable.tumblr.com/)
+* Timmy Zhou -- [ML assignment 1] (https://medium.com/@tz1343/intro-to-ml-1-343d8cbb4d38)
