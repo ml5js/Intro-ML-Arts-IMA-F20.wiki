@@ -10,3 +10,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Eric Ding -- [Knights of the Square Table](https://knightsofthesquaretable.tumblr.com/)
 * Timmy Zhou -- [ML assignment 1](https://medium.com/@tz1343/intro-to-ml-1-343d8cbb4d38)
 * William Mlekush -- [Week 1 | Every Day AI](https://williammlekush.com/every-day-ai/)
+* Vee -- [Reflections on A People's Guide to AI](http://wp.nyu.edu/abudhabi-vnling/week-1/)
