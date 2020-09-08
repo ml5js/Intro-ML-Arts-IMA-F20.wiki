@@ -11,3 +11,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Timmy Zhou -- [ML assignment 1](https://medium.com/@tz1343/intro-to-ml-1-343d8cbb4d38)
 * William Mlekush -- [Week 1 | Every Day AI](https://williammlekush.com/every-day-ai/)
 * Vee -- [Reflections on A People's Guide to AI](http://wp.nyu.edu/abudhabi-vnling/week-1/)
+* Haneen -- [Reflections — A People’s Guide to AI](https://medium.com/@hf953/reflections-a-peoples-guide-to-ai-3ec6cce6583a)
