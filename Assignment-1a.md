@@ -12,3 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 * William Mlekush -- [Week 1 | Every Day AI](https://williammlekush.com/every-day-ai/)
 * Vee -- [Reflections on A People's Guide to AI](http://wp.nyu.edu/abudhabi-vnling/week-1/)
 * Haneen -- [Reflections — A People’s Guide to AI](https://medium.com/@hf953/reflections-a-peoples-guide-to-ai-3ec6cce6583a)
+* Omar -- [Blog Post 1](https://omarouldali.wordpress.com/2020/09/08/week-1-a-peoples-guide-to-ai/)
