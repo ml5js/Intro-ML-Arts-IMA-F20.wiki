@@ -7,7 +7,7 @@
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
 * Name -- [post title](post url)
 * Dan -- [People's Guide to AI Reading Blog post and exercise](https://shiffman.net/blog1/url)
-* Eric -- [Knights of the Square Table](https://knightsofthesquaretable.tumblr.com/)
+* Eric -- [Reflections on A People's Guide to AI](https://knightsofthesquaretable.tumblr.com/post/628793035603460096/the-first-four-things-that-come-to-my-mind-when-i)
 * Timmy -- [ML assignment 1](https://medium.com/@tz1343/intro-to-ml-1-343d8cbb4d38)
 * William -- [Week 1 | Everyday AI](https://williammlekush.com/everyday-ai/)
 * Vee -- [Reflections on A People's Guide to AI](http://wp.nyu.edu/abudhabi-vnling/week-1/)
