@@ -1,0 +1,1 @@
+Eric - [Messing with MobileNet](https://knightsofthesquaretable.tumblr.com/post/628826188105891840/intro-to-ml-assignment-1b)
