@@ -9,7 +9,7 @@ You are not required to make your posts publicly available, please see [these pr
 * Dan -- [People's Guide to AI Reading Blog post and exercise](https://shiffman.net/blog1/url)
 * Eric -- [Knights of the Square Table](https://knightsofthesquaretable.tumblr.com/)
 * Timmy -- [ML assignment 1](https://medium.com/@tz1343/intro-to-ml-1-343d8cbb4d38)
-* William -- [Week 1 | Every Day AI](https://williammlekush.com/every-day-ai/)
+* William -- [Week 1 | Everyday AI](https://williammlekush.com/everyday-ai/)
 * Vee -- [Reflections on A People's Guide to AI](http://wp.nyu.edu/abudhabi-vnling/week-1/)
 * Haneen -- [Reflections — A People’s Guide to AI](https://medium.com/@hf953/reflections-a-peoples-guide-to-ai-3ec6cce6583a)
 * Omar -- [Blog Post 1](https://omarouldali.wordpress.com/2020/09/08/week-1-a-peoples-guide-to-ai/)
