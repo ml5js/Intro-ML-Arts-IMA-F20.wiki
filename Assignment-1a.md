@@ -15,3 +15,5 @@ You are not required to make your posts publicly available, please see [these pr
 * Omar -- [Blog Post 1](https://omarouldali.wordpress.com/2020/09/08/week-1-a-peoples-guide-to-ai/)
 * Jeanne Rahmey -- [Assignment 1](http://wp.nyu.edu/tischschoolofthearts-myimablog/machine-learning-assignment-1/)
 * Shihao (Tiger) Zhang -- [Thoughts on A People’s Guide to AI](https://bubberducky.home.blog/2020/09/09/thoughts-on-a-peoples-guide-to-ai/)
+* Sydney -- [ML Week1: A People’s Guide to AI](https://sydftx666.wordpress.com/2020/09/08/a-peoples-guide-to-ai/)
+
