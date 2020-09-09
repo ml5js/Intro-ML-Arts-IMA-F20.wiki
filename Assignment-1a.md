@@ -17,3 +17,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Shihao (Tiger) Zhang -- [Thoughts on A People’s Guide to AI](https://bubberducky.home.blog/2020/09/09/thoughts-on-a-peoples-guide-to-ai/)
 * Sydney -- [ML Week1: A People’s Guide to AI](https://sydftx666.wordpress.com/2020/09/08/a-peoples-guide-to-ai/)
 * Apoorva -- [A People's Guide to AI Response](https://medium.com/@apoorva72900/when-you-hear-the-words-artificial-intelligence-what-are-the-first-four-things-that-come-to-61433c5c20ca)
+* Aite -- [A People’s Guide to AI: My thoughts](https://medium.com/@ae1383/a-peoples-guide-to-ai-my-thoughts-3eba5fc382d2)
