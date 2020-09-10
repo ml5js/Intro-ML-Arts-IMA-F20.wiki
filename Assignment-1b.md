@@ -1,1 +1,8 @@
-Eric - [Messing with MobileNet](https://knightsofthesquaretable.tumblr.com/post/628826188105891840/intro-to-ml-assignment-1b)
+## Instructions
+1. Review [Session 1b materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/tree/main/01_intro#1b-introduction-to-ml5js-and-pre-trained-models).
+3. Complete the [assignment as described at the bottom of the Session 1 page](3. Complete the [assignment as described on the Session 1 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/tree/main/01_intro#assignment-1b) and post a link to your work below. -- ***Due Tuesday, September 8***
+) and post a link to your work below. -- ***Due Sunday, September 13***
+
+### Post your work
+You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
+* Eric - [Messing with MobileNet](https://knightsofthesquaretable.tumblr.com/post/628826188105891840/intro-to-ml-assignment-1b)
