@@ -6,3 +6,4 @@
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
 * Eric - [Messing with MobileNet](https://knightsofthesquaretable.tumblr.com/post/628826188105891840/intro-to-ml-assignment-1b)
 * Timmy - [Imagenet](https://medium.com/@tz1343/intro-to-ml-post-2-d7b7e2a790f3)
+* Apoorva [ImageNet](https://github.com/apoorvaramak/MLfortheArts/blob/master/1bBlogPost.md)
