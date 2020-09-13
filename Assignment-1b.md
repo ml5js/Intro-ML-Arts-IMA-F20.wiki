@@ -8,4 +8,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Timmy - [Imagenet](https://medium.com/@tz1343/intro-to-ml-post-2-d7b7e2a790f3)
 * Apoorva - [ImageNet](https://github.com/apoorvaramak/MLfortheArts/blob/master/1bBlogPost.md)
 * Will - [Week 2 | Image Classification](https://williammlekush.com/week-2-image-classification/)
-* James - [Assignment 2] (https://wp.nyu.edu/jab1294/2020/09/13/assignment-2/)
+* James - [Assignment 2](https://wp.nyu.edu/jab1294/2020/09/13/assignment-2/)
