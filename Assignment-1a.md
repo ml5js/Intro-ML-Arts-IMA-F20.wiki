@@ -19,3 +19,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Sydney -- [ML Week1: A People’s Guide to AI](https://sydftx666.wordpress.com/2020/09/08/a-peoples-guide-to-ai/)
 * Apoorva -- [A People's Guide to AI Response](https://github.com/apoorvaramak/MLfortheArts/blob/master/APGTAI.md)
 * Aite -- [A People’s Guide to AI: My thoughts](https://medium.com/@ae1383/a-peoples-guide-to-ai-my-thoughts-3eba5fc382d2)
+* Cyrus -- [Homework 1 – “A People’s Guide to AI”](https://wp.nyu.edu/shanghai-cyg229/intro2ml_hw1/)
