@@ -10,3 +10,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Will - [Week 2 | Image Classification](https://williammlekush.com/week-2-image-classification/)
 * James - [Assignment 2](https://wp.nyu.edu/jab1294/2020/09/13/assignment-2/)
 * Omar - [Blog Post 2](https://omarouldali.wordpress.com/2020/09/08/example-post/)
+* Jeanne - [Imagenet](http://wp.nyu.edu/tischschoolofthearts-myimablog/imagenet-jeanne-rahmey/)
