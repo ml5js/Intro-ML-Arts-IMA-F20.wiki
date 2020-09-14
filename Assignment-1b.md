@@ -14,3 +14,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Sydney - [Assignment 1B](https://sydftx666.wordpress.com/2020/09/13/1b-image-classification-what-could-go-wrong/)
 * Aite - [ImageNet](https://medium.com/@ae1383/imagenet-a210522889d2)
 * Tiger - [ImageNet](https://bubberducky.home.blog/2020/09/14/image-classification/)
+* Tyler - [ImageNet](https://www.tys.tools/blog/imagenet-image-classification)
