@@ -16,3 +16,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Vee - [MobileNet and Image Classification](http://wp.nyu.edu/abudhabi-vnling/week-2/)
 * Tiger - [ImageNet](https://bubberducky.home.blog/2020/09/14/image-classification/)
 * Tyler - [ImageNet](https://www.tys.tools/blog/imagenet-image-classification)
+* Haneen - [ImageNet: Analysis](https://medium.com/@hf953/imagenet-analysis-e9c4bda8ad)
