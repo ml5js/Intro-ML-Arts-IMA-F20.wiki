@@ -11,3 +11,4 @@ You are not required to make your posts publicly available, please see [these pr
 * James - [Assignment 2](https://wp.nyu.edu/jab1294/2020/09/13/assignment-2/)
 * Omar - [Blog Post 2](https://omarouldali.wordpress.com/2020/09/08/example-post/)
 * Jeanne - [Imagenet](http://wp.nyu.edu/tischschoolofthearts-myimablog/imagenet-jeanne-rahmey/)
+* Sydney - [Assignment 1B](https://sydftx666.wordpress.com/2020/09/13/1b-image-classification-what-could-go-wrong/)
