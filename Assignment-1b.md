@@ -18,3 +18,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Tyler - [ImageNet](https://www.tys.tools/blog/imagenet-image-classification)
 * Haneen - [ImageNet: Analysis](https://medium.com/@hf953/imagenet-analysis-e9c4bda8ad)
 * Jianhao -[Week2 Blogpost](https://mjh-interactive-media-art-nyu.blogspot.com/2020/09/assigment-1b-imagenet-and-mobilenet.html)
+* Cyrus - [Homework 2 – Assignment 1B](https://wp.nyu.edu/shanghai-cyg229/homework-2-assignment-1b/)
