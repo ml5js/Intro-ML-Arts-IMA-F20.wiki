@@ -18,3 +18,7 @@
 * [Resources for Creating a Documentation Blog](Blog-Resources)
 * [Datasets](Datasets)
 * [Brief History of Artificial Neural Networks](https://github.com/ml5js/Intro-ML-Arts-IMA/wiki/Brief-History-of-Artificial-Neural-Networks)
+
+
+
+*[z](https://nyu.zoom.us/j/98814248780?pwd=dHZIdHJ4VERnNmhKVm5Cazk0UGpUZz0)
