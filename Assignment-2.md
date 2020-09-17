@@ -1,6 +1,6 @@
 ## Instructions
 1. Review [Session 2 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/tree/main/02_transfer_learning).
-3. Complete the [assignment as described at the bottom of the Session 1 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/tree/main/02_transfer_learning#assignment-2) and post a link to your work below. -- ***Due Sunday, September 20***
+3. Complete the [assignment as described at the bottom of the Session 2 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/tree/main/02_transfer_learning#assignment-2) and post a link to your work below. -- ***Due Sunday, September 20***
 
 ### Post your work
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
