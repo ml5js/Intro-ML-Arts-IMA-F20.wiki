@@ -7,4 +7,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Name - [title blog post](url), [title p5 sketch](url)
 * Jeanne Rahmey - [Excavating AI Response](http://wp.nyu.edu/tischschoolofthearts-myimablog/excavating-ai-re…se-jeanne-rahmey/), [title p5 sketch](url)
 * Timmy Zhou - [Labels Response + Model](https://medium.com/@tz1343/intro-to-ml-post-3-df9b3769aeb7)
-* William Mlekush - [Week 3 | Stop Trying to Force Points out of Wiggles!](https://williammlekush.com/week-3-stop-trying-to-force-points-out-of-wiggles/) [Futility_GestureControlled](https://editor.p5js.org/williammlekush/sketches/l3IFQ9bQm)
+* William Mlekush - [Week 3 | Stop Trying to Force Points out of Wiggles!](https://williammlekush.com/week-3-stop-trying-to-force-points-out-of-wiggles/), [Futility_GestureControlled](https://editor.p5js.org/williammlekush/sketches/l3IFQ9bQm)
