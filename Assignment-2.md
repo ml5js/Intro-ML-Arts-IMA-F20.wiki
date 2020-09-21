@@ -14,3 +14,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Sydney Hu - [Assignment 2: Nominalizing Adjectives](https://sydftx666.wordpress.com/2020/09/20/nominalizing-adjectives-machine-learning-and-linguistic-structuralism/), [Facial Arp](https://sydftx666.wordpress.com/2020/09/21/facial-arp/)
 * Tiger Zhang - [Labels and ML](https://bubberducky.home.blog/2020/09/21/labels-and-ml/)
 * Eric Ding - [Art and Image Classification](https://wp.nyu.edu/enfinity/assignment-2-using-image-classification-to-make-art/)
+* Cyrus Guo - [Session B: Homework](https://wp.nyu.edu/shanghai-cyg229/session-b-homework/)
