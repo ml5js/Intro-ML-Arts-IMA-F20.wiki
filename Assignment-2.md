@@ -16,3 +16,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Eric Ding - [Art and Image Classification](https://wp.nyu.edu/enfinity/assignment-2-using-image-classification-to-make-art/)
 * Cyrus Guo - [Session B: Homework](https://wp.nyu.edu/shanghai-cyg229/session-b-homework/)
 * Jianhao Ma - [Moral Machines, Heavy Rain](https://mjh-interactive-media-art-nyu.blogspot.com/2020/09/assignment-2a.html)
+* Haneen Fathy - [Assignment 2: Excavating AI](https://medium.com/@haneenashrafmagdy/excava-d094193a80bb), [p5 Sketch](https://editor.p5js.org/haneenfathy/sketches/QaxICzBvr)
