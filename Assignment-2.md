@@ -11,6 +11,6 @@ You are not required to make your posts publicly available, please see [these pr
 * Vee Nis Ling - [Week 3: Excavating AI and Transfer Learning with Teachable Machine](https://wp.nyu.edu/abudhabi-vnling/week-3/)
 * James Baffour  - [OOTD](https://jamesbaffour.com/ootd), [Outfit of the Day](https://editor.p5js.org/jamesb/sketches/qj6pemVrJ)
 * Apoorva Ramakrishnan - [Week 3 Blog](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week2BlogPost.md) , [Week 3 Code](https://editor.p5js.org/aramakrishnan/sketches/PVO_wSVI4)
-* Sydney Hu - [Assignment 2: Nominalizing Adjectives](https://sydftx666.wordpress.com/2020/09/20/nominalizing-adjectives-machine-learning-and-linguistic-structuralism/)
+* Sydney Hu - [Assignment 2: Nominalizing Adjectives](https://sydftx666.wordpress.com/2020/09/20/nominalizing-adjectives-machine-learning-and-linguistic-structuralism/), [Facial Arp](https://sydftx666.wordpress.com/2020/09/21/facial-arp/)
 * Tiger Zhang - [Labels and ML](https://bubberducky.home.blog/2020/09/21/labels-and-ml/)
 * Eric Ding - [Art and Image Classification](https://wp.nyu.edu/enfinity/assignment-2-using-image-classification-to-make-art/)
