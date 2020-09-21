@@ -15,4 +15,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Tiger Zhang - [Labels and ML](https://bubberducky.home.blog/2020/09/21/labels-and-ml/)
 * Eric Ding - [Art and Image Classification](https://wp.nyu.edu/enfinity/assignment-2-using-image-classification-to-make-art/)
 * Cyrus Guo - [Session B: Homework](https://wp.nyu.edu/shanghai-cyg229/session-b-homework/)
-* Jianhao Ma - [Moral Machines, Heavy Rain](https://mjh-interactive-media-art-nyu.blogspot.com/2020/09/assignment-2a.html_
+* Jianhao Ma - Moral Machines, Heavy Rain(https://mjh-interactive-media-art-nyu.blogspot.com/2020/09/assignment-2a.html_
