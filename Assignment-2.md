@@ -18,3 +18,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Jianhao Ma - [Moral Machines, Heavy Rain](https://mjh-interactive-media-art-nyu.blogspot.com/2020/09/assignment-2a.html)
 * Haneen Fathy - [Assignment 2: Excavating AI](https://medium.com/@haneenashrafmagdy/excava-d094193a80bb), [p5 Sketch](https://editor.p5js.org/haneenfathy/sketches/QaxICzBvr)
 * Tyler Burrell - [Week 3 Blog], (https://www.tys.tools/blog/excavating-ai-image-classifier)
+* Aite Eboigbe - [Teachable Machine](https://medium.com/@ae1383/teachable-machine-55c54d5121ee),[P5 Code](https://editor.p5js.org/nohr/sketches/s-RYWlVi3)
