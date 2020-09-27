@@ -6,4 +6,4 @@
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
 * Name - [title blog post](url), [title p5 sketch](url)
 * Name - [PoseNet: Meh](https://williammlekush.com/meh/), [PoseNet Virtual Being](https://editor.p5js.org/williammlekush/sketches/R2zXE6RPq)
-* Sydney - [A3: Where It Shines](https://sydftx666.wordpress.com/2020/09/27/where-it-shines/)
+* Sydney - [Where It Shines](https://sydftx666.wordpress.com/2020/09/27/where-it-shines/), [Wear A mask Please](https://editor.p5js.org/Sydftx666/sketches/qamMNEQ3r)
