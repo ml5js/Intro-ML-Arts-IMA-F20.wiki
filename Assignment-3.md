@@ -11,3 +11,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Timmy - [Hw Post](https://medium.com/@tz1343/machine-learning-model-practice-7e22f5c49cd)
 * Eric- [CoCoSSD and SketchRNN](https://wp.nyu.edu/enfinity/assignment-3-datasets-and-machine-learning/)
 * Tiger - [Attempt](https://bubberducky.home.blog/2020/09/28/attempt-on-trying-faceapi/)
+* Jianhao - [Bikers Friendly](https://mjh-interactive-media-art-nyu.blogspot.com/2020/09/a3-bikers-friendly.html)
