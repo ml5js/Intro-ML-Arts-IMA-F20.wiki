@@ -8,3 +8,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Name - [PoseNet: Meh](https://williammlekush.com/meh/), [PoseNet Virtual Being](https://editor.p5js.org/williammlekush/sketches/R2zXE6RPq)
 * Sydney - [Where It Shines](https://sydftx666.wordpress.com/2020/09/27/where-it-shines/), [Wear A mask Please](https://editor.p5js.org/Sydftx666/sketches/qamMNEQ3r)
 * Haneen - [Do Re Mi](https://medium.com/@hf953/do-re-mi-b5ed0edb993c), [p5 sketch](https://editor.p5js.org/haneenfathy/sketches/oXtwafiyP)
+* Timmy - [Hw Post](https://medium.com/@tz1343/machine-learning-model-practice-7e22f5c49cd)
