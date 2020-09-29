@@ -14,3 +14,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Jianhao - [Bikers Friendly](https://mjh-interactive-media-art-nyu.blogspot.com/2020/09/a3-bikers-friendly.html)
 * Vee - [Week 4: PoseNet](https://wp.nyu.edu/abudhabi-vnling/week-4-2/), [Don't Drop the Balloon!](https://editor.p5js.org/vnling/full/Qk_FFXqt5)
 * Apoorva [Week 4 Blog Post](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week3BlogPost.md)
+* James- [Assignment 3]( http://wp.nyu.edu/jab1294/2020/09/29/assignment-3/), [Dontkillmemom](https://editor.p5js.org/jamesb/sketches/fl3Odfv0-)
