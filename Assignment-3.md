@@ -18,3 +18,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Apoorva [Week 4 Blog Post](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week3BlogPost.md)
 * James- [Assignment 3]( http://wp.nyu.edu/jab1294/2020/09/29/assignment-3/), [Dontkillmemom](https://editor.p5js.org/jamesb/sketches/fl3Odfv0-)
 * Jeanne Rahmey - [ML PoseNet Model](http://wp.nyu.edu/tischschoolofthearts-myimablog/ml-posenet-model-jeanne/), [PoseNet_Jeanne](https://editor.p5js.org/jeannerahmey/sketches/hVD7_mF11)
+* Omar Ould Ali - [Week 4 Assignment] https://editor.p5js.org/soablackwhite/sketches/-G8TuSLGs
