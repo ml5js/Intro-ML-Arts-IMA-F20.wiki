@@ -10,6 +10,7 @@ You are not required to make your posts publicly available, please see [these pr
 * William Mlekush - [Week 3 | Stop Trying to Force Points out of Wiggles!](https://williammlekush.com/week-3-stop-trying-to-force-points-out-of-wiggles/), [Futility_GestureControlled](https://editor.p5js.org/williammlekush/sketches/l3IFQ9bQm)
 * Vee Nis Ling - [Week 3: Excavating AI and Transfer Learning with Teachable Machine](https://wp.nyu.edu/abudhabi-vnling/week-3/), [pacman but make it ml](https://editor.p5js.org/vnling/full/gQTVYBBS5)
 * James Baffour  - [OOTD](https://jamesbaffour.com/ootd), [Outfit of the Day](https://editor.p5js.org/jamesb/sketches/qj6pemVrJ)
+* Omar Ould Ali - [Week 3: Tangled Nodes](https://omarouldali.wordpress.com/2020/09/28/week-2/)
 * Apoorva Ramakrishnan - [Week 3 Blog](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week2BlogPost.md) , [Week 3 Code](https://editor.p5js.org/aramakrishnan/sketches/PVO_wSVI4)
 * Sydney Hu - [Assignment 2: Nominalizing Adjectives](https://sydftx666.wordpress.com/2020/09/20/nominalizing-adjectives-machine-learning-and-linguistic-structuralism/), [Facial Arp](https://sydftx666.wordpress.com/2020/09/21/facial-arp/)
 * Tiger Zhang - [Labels and ML](https://bubberducky.home.blog/2020/09/21/labels-and-ml/)
