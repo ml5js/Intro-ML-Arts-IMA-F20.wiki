@@ -1,0 +1,7 @@
+## Instructions
+1. Review [Session 4 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/tree/main/04_training).
+2. Complete the [assignment as described at the bottom of the Session 4 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/blob/main/04_training/README.md#assignment-4-due-sunday-october-4) and post a link to your work below. -- ***Due Sunday, Oct 4***
+### Post your work
+
+You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
+* Name - [title blog post](url), [title p5 sketch](url)
