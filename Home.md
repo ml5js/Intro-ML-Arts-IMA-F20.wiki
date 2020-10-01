@@ -3,6 +3,7 @@
 * [Assignment 1b](Assignment-1b)
 * [Assignment 2](Assignment-2)
 * [Assignment 3](Assignment-3)
+* [Assignment 4](Assignment-4)
 
 ## Final
 * TBD
