@@ -19,3 +19,4 @@ You are not required to make your posts publicly available, please see [these pr
 * James- [Assignment 3]( http://wp.nyu.edu/jab1294/2020/09/29/assignment-3/), [Dontkillmemom](https://editor.p5js.org/jamesb/sketches/fl3Odfv0-)
 * Jeanne Rahmey - [ML PoseNet Model](http://wp.nyu.edu/tischschoolofthearts-myimablog/ml-posenet-model-jeanne/), [PoseNet_Jeanne](https://editor.p5js.org/jeannerahmey/sketches/hVD7_mF11)
 * Omar Ould Ali - [Week 4: are mistakes mistakes](https://editor.p5js.org/soablackwhite/sketches/-G8TuSLGs), [Pulsing Hand](https://editor.p5js.org/soablackwhite/sketches/-G8TuSLGs)
+* Cyrus - [Assignment 3B](https://wp.nyu.edu/shanghai-cyg229/iml-assignment-3b/)
