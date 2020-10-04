@@ -7,3 +7,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Name - [title blog post](url), [title p5 sketch](url)
 * Will - [Week 5 | Revisiting Surveillance](https://williammlekush.com/week-5-revisiting-surveillance/), [200104_Revisiting Surveillance](https://editor.p5js.org/williammlekush/sketches/nCn3j7HUx)
 * Eric - [Having some fun with noise](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-4-training-models/), [p5 sketch that's also in the post](https://editor.p5js.org/minicrazymind/sketches/cV4uGlbCg)
+* Haneen - [Mood Swings](https://medium.com/@hf953/mood-swings-dce1a28be972), [p5 sketch](https://editor.p5js.org/haneenfathy/sketches/VZSzyeihH)
