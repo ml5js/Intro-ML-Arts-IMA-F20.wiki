@@ -19,4 +19,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Haneen Fathy - [Assignment 2: Excavating AI](https://medium.com/@haneenashrafmagdy/excava-d094193a80bb), [p5 Sketch](https://editor.p5js.org/haneenfathy/sketches/QaxICzBvr)
 * Tyler Burrell - [Week 3 Blog], (https://www.tys.tools/blog/excavating-ai-image-classifier)
 * Aite Eboigbe - [Teachable Machine](https://medium.com/@ae1383/teachable-machine-55c54d5121ee),[P5 Code](https://editor.p5js.org/nohr/sketches/s-RYWlVi3)
-* Omar Ould Ali - [Week 3: Tangled Nodes](https://omarouldali.wordpress.com/2020/09/28/week-2/), [p5 sketch](https://editor.p5js.org/soablackwhite/sketches/xQSiwCiWq]
+* Omar Ould Ali - [Week 3: Tangled Nodes](https://omarouldali.wordpress.com/2020/09/28/week-2/), [p5 sketch](https://editor.p5js.org/soablackwhite/sketches/xQSiwCiWq)
