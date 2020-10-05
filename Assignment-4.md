@@ -14,3 +14,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Omar - [Week 5: ML for all](https://omarouldali.wordpress.com/2020/10/05/ml-for-all/)
 * James- [Week 5]( http://wp.nyu.edu/jab1294/2020/10/05/week-4/)
 * Tiger - [Response](https://bubberducky.home.blog/2020/10/05/response-and-eye-tracking/)
+* Ty - [Neural Network](www.tys.tools/blog/neural-networks), [Ty](url)
