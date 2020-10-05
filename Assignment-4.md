@@ -15,4 +15,4 @@ You are not required to make your posts publicly available, please see [these pr
 * James- [Week 5]( http://wp.nyu.edu/jab1294/2020/10/05/week-4/)
 * Tiger - [Response](https://bubberducky.home.blog/2020/10/05/response-and-eye-tracking/)
 * Ty - [Neural Network](www.tys.tools/blog/neural-networks), [Ty](url)
-* Apoorva [week 5 Blog Post](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week5BlogPost.md)
+* Apoorva [Week 5 Blog Post](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week5BlogPost.md)
