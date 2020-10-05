@@ -16,3 +16,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Tiger - [Response](https://bubberducky.home.blog/2020/10/05/response-and-eye-tracking/)
 * Ty - [Neural Network](www.tys.tools/blog/neural-networks), [Ty](url)
 * Apoorva [Week 5 Blog Post](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week5BlogPost.md)
+* Jianhao [Tried Image Transfer](https://mjh-interactive-media-art-nyu.blogspot.com/2020/10/assigment-4.html)
