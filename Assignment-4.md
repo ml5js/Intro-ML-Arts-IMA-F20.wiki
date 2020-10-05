@@ -11,3 +11,5 @@ You are not required to make your posts publicly available, please see [these pr
 * Timmy - [Week 5 Blog](https://medium.com/@tz1343/how-can-machine-learning-support-peoples-existing-creative-practices-d0f7b0bcc8ac)
 * Sydney - [A4: Show Not Tell](https://sydftx666.wordpress.com/2020/10/04/show-not-tell/)
 * Omar - [Week 5: ML for all](https://omarouldali.wordpress.com/2020/10/05/ml-for-all/)
+* James- [Week 5]( http://wp.nyu.edu/jab1294/2020/10/05/week-4/)
+
