@@ -10,3 +10,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Haneen - [Mood Swings](https://medium.com/@hf953/mood-swings-dce1a28be972), [p5 sketch](https://editor.p5js.org/haneenfathy/sketches/VZSzyeihH)
 * Timmy - [Week 5 Blog](https://medium.com/@tz1343/how-can-machine-learning-support-peoples-existing-creative-practices-d0f7b0bcc8ac)
 * Sydney - [A4: Show Not Tell](https://sydftx666.wordpress.com/2020/10/04/show-not-tell/)
+* Omar - [Week 5: ML for all](https://omarouldali.wordpress.com/2020/10/05/ml-for-all/)
