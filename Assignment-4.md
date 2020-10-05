@@ -8,6 +8,7 @@ You are not required to make your posts publicly available, please see [these pr
 * Will - [Week 5 | Revisiting Surveillance](https://williammlekush.com/week-5-revisiting-surveillance/), [200104_Revisiting Surveillance](https://editor.p5js.org/williammlekush/sketches/nCn3j7HUx)
 * Eric - [Having some fun with noise](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-4-training-models/), [p5 sketch that's also in the post](https://editor.p5js.org/minicrazymind/sketches/cV4uGlbCg)
 * Haneen - [Mood Swings](https://medium.com/@hf953/mood-swings-dce1a28be972), [p5 sketch](https://editor.p5js.org/haneenfathy/sketches/VZSzyeihH)
+* Jeanne - [ML Neural Network Training](http://wp.nyu.edu/tischschoolofthearts-myimablog/ml-neural-network-training/), [PoseNet Regression Color Circle](https://editor.p5js.org/jeannerahmey/sketches/Zddiy0SyC)
 * Timmy - [Week 5 Blog](https://medium.com/@tz1343/how-can-machine-learning-support-peoples-existing-creative-practices-d0f7b0bcc8ac)
 * Sydney - [A4: Show Not Tell](https://sydftx666.wordpress.com/2020/10/04/show-not-tell/), [Air Drum Pad](https://editor.p5js.org/Sydftx666/sketches/2SiAcM49J)
 * Omar - [Week 5: ML for all](https://omarouldali.wordpress.com/2020/10/05/ml-for-all/)
