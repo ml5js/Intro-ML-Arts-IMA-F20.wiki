@@ -9,7 +9,7 @@ You are not required to make your posts publicly available, please see [these pr
 * Eric - [Having some fun with noise](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-4-training-models/), [p5 sketch that's also in the post](https://editor.p5js.org/minicrazymind/sketches/cV4uGlbCg)
 * Haneen - [Mood Swings](https://medium.com/@hf953/mood-swings-dce1a28be972), [p5 sketch](https://editor.p5js.org/haneenfathy/sketches/VZSzyeihH)
 * Timmy - [Week 5 Blog](https://medium.com/@tz1343/how-can-machine-learning-support-peoples-existing-creative-practices-d0f7b0bcc8ac)
-* Sydney - [A4: Show Not Tell](https://sydftx666.wordpress.com/2020/10/04/show-not-tell/)
+* Sydney - [A4: Show Not Tell](https://sydftx666.wordpress.com/2020/10/04/show-not-tell/), [Air Drum Pad](https://editor.p5js.org/Sydftx666/sketches/2SiAcM49J)
 * Omar - [Week 5: ML for all](https://omarouldali.wordpress.com/2020/10/05/ml-for-all/)
 * James- [Week 5]( http://wp.nyu.edu/jab1294/2020/10/05/week-4/)
 
