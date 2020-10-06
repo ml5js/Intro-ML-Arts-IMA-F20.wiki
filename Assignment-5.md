@@ -5,6 +5,7 @@
 ### For ***Wednesday, Oct 7***, complete [step 1 of week's assignment](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/tree/main/05_training#assignment-5-due-sunday-october-11).
 Post a link to the dataset you found and any notes below!
 * Name - [dataset](url) - any comments or notes
+* Vee - [Big Data Breaches/Hacks](https://docs.google.com/spreadsheets/d/1i0oIJJMRG-7t1GT-mr4smaTTU7988yXVz8nPlwaJ8Xk/edit#gid=2) - raw data for the visualization [here](https://www.informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/)
 
 ### Blog posts (due Oct 11)
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
