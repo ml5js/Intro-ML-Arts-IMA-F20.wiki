@@ -14,6 +14,7 @@ Post a link to the dataset you found and any notes below!
 * Jeanne - [Suicide Rates Overview 1985 to 2016](https://www.kaggle.com/russellyates88/suicide-rates-overview-1985-to-2016)
 * Aite - [Video Game Sales](https://www.kaggle.com/gregorut/videogamesales) - Can we predict the conditions in which people are more likely to play videogames? [visualization](https://www.kaggle.com/pratik1120/do-you-play-video-games-wanna-do-business-with-it)
 * Apoorva - [CTA Usage](https://www.kaggle.com/chicago/chicago-transit-authority-cta-data) - How many people actually use public transit? 
+* James - [New York Times Comments](https://www.kaggle.com/aashita/nyt-comments) - What kind of people are comfortable letting their opinions known publicly?
 
 ### Blog posts (due Oct 11)
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
