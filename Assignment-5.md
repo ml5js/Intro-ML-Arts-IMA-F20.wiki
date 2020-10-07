@@ -12,6 +12,7 @@ Post a link to the dataset you found and any notes below!
 * Omar [Heart Failure](https://www.kaggle.com/andrewmvd/heart-failure-clinical-data) - what's my life expectancy before I die of heart failure?
 * Haneen - [Stack Overflow](https://www.kaggle.com/stackoverflow/stackoverflow) - can we predict which technology will be the next big thing?
 * Jeanne - [Suicide Rates Overview 1985 to 2016](https://www.kaggle.com/russellyates88/suicide-rates-overview-1985-to-2016)
+* Aite - [Video Game Sales](https://www.kaggle.com/gregorut/videogamesales) - Can we predict the conditions in which people are more likely to play videogames? [visualization](https://www.kaggle.com/pratik1120/do-you-play-video-games-wanna-do-business-with-it)
 
 ### Blog posts (due Oct 11)
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
