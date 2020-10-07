@@ -9,6 +9,7 @@ Post a link to the dataset you found and any notes below!
 * Sydney - [Top Spotify songs from 2010-2019](https://www.kaggle.com/leonardopena/top-spotify-songs-from-20102019-by-year) - Wouldn't it be great if we can predict the next hit song?
 * Will - [1.88 Million US Wildfires](https://www.kaggle.com/rtatman/188-million-us-wildfires) - Let's predict some wildfires. Useful for visualizing climate change.
 * Eric - [5 Types of Art](https://www.kaggle.com/thedownhill/art-images-drawings-painting-sculpture-engraving) - Can possibly make interesting combinations of art?
+* Omar [Heart Failure](https://www.kaggle.com/andrewmvd/heart-failure-clinical-data) - what's my life expectancy before I die of heart failure?
 
 
 ### Blog posts (due Oct 11)
