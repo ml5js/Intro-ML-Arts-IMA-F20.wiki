@@ -7,7 +7,7 @@ Post a link to the dataset you found and any notes below!
 * Name - [dataset](url) - any comments or notes
 * Vee - [Big Data Breaches/Hacks](https://docs.google.com/spreadsheets/d/1i0oIJJMRG-7t1GT-mr4smaTTU7988yXVz8nPlwaJ8Xk/edit#gid=2) - raw data for the visualization [here](https://www.informationisbeautiful.net/visualizations/worlds-biggest-data-breaches-hacks/)
 * Sydney - [Top Spotify songs from 2010-2019](https://www.kaggle.com/leonardopena/top-spotify-songs-from-20102019-by-year) - Wouldn't it be great if we can predict the next hit song?
-* Will - [1.88 Million US Wildfires](https://www.kaggle.com/rtatman/188-million-us-wildfires) - Let's predict some wildfires. Useful for visualizing climate change.
+* Will - [COVID-19 in South Korea](https://www.kaggle.com/kimjihoo/coronavirusdataset) - What can we learn from South Korea's response?
 * Eric - [5 Types of Art](https://www.kaggle.com/thedownhill/art-images-drawings-painting-sculpture-engraving) - Can possibly make interesting combinations of art?
 * Omar [Heart Failure](https://www.kaggle.com/andrewmvd/heart-failure-clinical-data) - what's my life expectancy before I die of heart failure?
 * Haneen - [Stack Overflow](https://www.kaggle.com/stackoverflow/stackoverflow) - can we predict which technology will be the next big thing?
