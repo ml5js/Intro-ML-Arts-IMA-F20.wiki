@@ -27,3 +27,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Omar - [Week 6: Datasets & Training](https://omarouldali.wordpress.com/2020/10/11/week-6-why-isnt-this-working-aaaaaa)
 * James- [Wk 6](http://wp.nyu.edu/jab1294/2020/10/10/assignment-5/‎)
 * Vee - [Week 6: Data Collection and Evaluation](http://wp.nyu.edu/abudhabi-vnling/week-6/), [sketch](https://editor.p5js.org/vnling/sketches/EQCOL235O)
+* Eric - [Trying to code a pixel art generator](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-5/)
