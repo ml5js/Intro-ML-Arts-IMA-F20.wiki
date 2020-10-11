@@ -25,3 +25,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Timmy - [[Week 6 | Dissecting Lydia's sketch]](https://medium.com/@tz1343/week-6-ml-hw-cc1b370d08f9)
 * Haneen - [Week 6 | Stack Overflow](https://medium.com/@hf953/stack-overflow-dataset-1b69d970f0a4)
 * Omar - [Week 6: Datasets & Training](https://omarouldali.wordpress.com/2020/10/11/week-6-why-isnt-this-working-aaaaaa)
+* James- [Wk 6](http://wp.nyu.edu/jab1294/2020/10/10/assignment-5/ ‎)
