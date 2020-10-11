@@ -23,4 +23,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Name - [title blog post](url)
 * Will - [Week 6 | COVID Statistics & Surveillance Frustrations](https://williammlekush.com/week-6-covid-statistics-surveillance-frustrations/)
 * Timmy - [[Week 6 | Dissecting Lydia's sketch]](https://medium.com/@tz1343/week-6-ml-hw-cc1b370d08f9)
-* Haneen - [[Week 6 | Stack Overflow]](https://medium.com/@hf953/stack-overflow-dataset-1b69d970f0a4)
+* Haneen - [Week 6 | Stack Overflow](https://medium.com/@hf953/stack-overflow-dataset-1b69d970f0a4)
