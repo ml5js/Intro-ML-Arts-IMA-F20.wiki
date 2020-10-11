@@ -14,7 +14,6 @@ You are not required to make your posts publicly available, please see [these pr
 * Haneen -- [Reflections — A People’s Guide to AI](https://medium.com/@hf953/reflections-a-peoples-guide-to-ai-3ec6cce6583a)
 * Omar -- [Blog Post 1](https://omarouldali.wordpress.com/2020/09/08/week-1-a-peoples-guide-to-ai/)
 * James -- [First machine Learning Assignment](https://wp.nyu.edu/jab1294/2020/09/09/first-assignent-machine-learning/)
-
 * Jeanne -- [Assignment 1](http://wp.nyu.edu/tischschoolofthearts-myimablog/machine-learning-assignment-1/)
 * Shihao (Tiger) -- [Thoughts on A People’s Guide to AI](https://bubberducky.home.blog/2020/09/09/thoughts-on-a-peoples-guide-to-ai/)
 * Tyler -- [A People's Guide to AI] (www.tys.tools/blog/a-peoples-guide-to-ai)
