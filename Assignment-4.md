@@ -14,7 +14,7 @@ You are not required to make your posts publicly available, please see [these pr
 * Omar - [Week 5: ML for all](https://omarouldali.wordpress.com/2020/10/05/ml-for-all/)
 * James- [Week 5]( http://wp.nyu.edu/jab1294/2020/10/05/week-4/)
 * Tiger - [Response](https://bubberducky.home.blog/2020/10/05/response-and-eye-tracking/)
-* Ty - [Neural Network](www.tys.tools/blog/neural-networks), [Ty](url)
+* Ty - [Neural Network](https://www.tys.tools/blog/neural-networks), [Ty](url)
 * Apoorva [Week 5 Blog Post](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week5BlogPost.md)
 * Jianhao - [Tried Image Transfer](https://mjh-interactive-media-art-nyu.blogspot.com/2020/10/assigment-4.html)
 * Vee - [Week 5: Training Neural Networks](http://wp.nyu.edu/abudhabi-vnling/week-5/), [p5 sketch](https://editor.p5js.org/vnling/sketches/o6CIggu6S)
