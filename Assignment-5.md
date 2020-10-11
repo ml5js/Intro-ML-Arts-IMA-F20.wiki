@@ -16,6 +16,7 @@ Post a link to the dataset you found and any notes below!
 * Apoorva - [CTA Usage](https://www.kaggle.com/chicago/chicago-transit-authority-cta-data) - How many people actually use public transit? 
 * James - [New York Times Comments](https://www.kaggle.com/aashita/nyt-comments) - What kind of people are comfortable letting their opinions known publicly?
 * Tiger - [Indian food](https://www.kaggle.com/nehaprabhavalkar/indian-food-101) - A glance of an average of material and preparation to categorize Indian food
+* Timmy [Forest Cover](https://www.kaggle.com/usforestservice/usfs-fia)
 
 ### Blog posts (due Oct 11)
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
