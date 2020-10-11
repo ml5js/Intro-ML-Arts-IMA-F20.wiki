@@ -2,6 +2,17 @@
 1. Review [Session 5 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/tree/main/05_training).
 2. Complete the [assignment as described at the bottom of the Session 5 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/tree/main/05_training#assignment-5-due-sunday-october-11) and post a link to your work below.
 
+### Blog posts (due Oct 11)
+You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
+* Name - [title blog post](url)
+* Will - [Week 6 | COVID Statistics & Surveillance Frustrations](https://williammlekush.com/week-6-covid-statistics-surveillance-frustrations/)
+* Timmy - [[Week 6 | Dissecting Lydia's sketch]](https://medium.com/@tz1343/week-6-ml-hw-cc1b370d08f9)
+* Haneen - [Week 6 | Stack Overflow](https://medium.com/@hf953/stack-overflow-dataset-1b69d970f0a4)
+* Omar - [Week 6: Datasets & Training](https://omarouldali.wordpress.com/2020/10/11/week-6-why-isnt-this-working-aaaaaa)
+* James- [Wk 6](http://wp.nyu.edu/jab1294/2020/10/10/assignment-5/‎)
+* Vee - [Week 6: Data Collection and Evaluation](http://wp.nyu.edu/abudhabi-vnling/week-6/), [sketch](https://editor.p5js.org/vnling/sketches/EQCOL235O)
+* Eric - [Trying to code a pixel art generator](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-5/), [Image2JSON](https://editor.p5js.org/minicrazymind/sketches/4vShKNKC5), [InProgressTrainer](https://editor.p5js.org/minicrazymind/sketches/GBcVvZOOg)
+
 ### For ***Wednesday, Oct 7***, complete [step 1 of week's assignment](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/tree/main/05_training#assignment-5-due-sunday-october-11).
 Post a link to the dataset you found and any notes below!
 * Name - [dataset](url) - any comments or notes
@@ -17,14 +28,3 @@ Post a link to the dataset you found and any notes below!
 * James - [New York Times Comments](https://www.kaggle.com/aashita/nyt-comments) - What kind of people are comfortable letting their opinions known publicly?
 * Tiger - [Indian food](https://www.kaggle.com/nehaprabhavalkar/indian-food-101) - A glance of an average of material and preparation to categorize Indian food
 * Timmy [Forest Cover](https://www.kaggle.com/usforestservice/usfs-fia)
-
-### Blog posts (due Oct 11)
-You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
-* Name - [title blog post](url)
-* Will - [Week 6 | COVID Statistics & Surveillance Frustrations](https://williammlekush.com/week-6-covid-statistics-surveillance-frustrations/)
-* Timmy - [[Week 6 | Dissecting Lydia's sketch]](https://medium.com/@tz1343/week-6-ml-hw-cc1b370d08f9)
-* Haneen - [Week 6 | Stack Overflow](https://medium.com/@hf953/stack-overflow-dataset-1b69d970f0a4)
-* Omar - [Week 6: Datasets & Training](https://omarouldali.wordpress.com/2020/10/11/week-6-why-isnt-this-working-aaaaaa)
-* James- [Wk 6](http://wp.nyu.edu/jab1294/2020/10/10/assignment-5/‎)
-* Vee - [Week 6: Data Collection and Evaluation](http://wp.nyu.edu/abudhabi-vnling/week-6/), [sketch](https://editor.p5js.org/vnling/sketches/EQCOL235O)
-* Eric - [Trying to code a pixel art generator](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-5/), [Image2JSON](https://editor.p5js.org/minicrazymind/sketches/4vShKNKC5), [InProgressTrainer](https://editor.p5js.org/minicrazymind/sketches/GBcVvZOOg)
