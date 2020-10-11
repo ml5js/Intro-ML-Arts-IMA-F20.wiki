@@ -26,3 +26,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Haneen - [Week 6 | Stack Overflow](https://medium.com/@hf953/stack-overflow-dataset-1b69d970f0a4)
 * Omar - [Week 6: Datasets & Training](https://omarouldali.wordpress.com/2020/10/11/week-6-why-isnt-this-working-aaaaaa)
 * James- [Wk 6](http://wp.nyu.edu/jab1294/2020/10/10/assignment-5/‎)
+* Vee - [Week 6: Data Collection and Evaluation](http://wp.nyu.edu/abudhabi-vnling/week-6/), [sketch](https://editor.p5js.org/vnling/sketches/EQCOL235O)
