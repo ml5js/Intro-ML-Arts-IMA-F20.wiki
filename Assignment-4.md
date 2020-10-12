@@ -18,3 +18,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Apoorva [Week 5 Blog Post](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week5BlogPost.md)
 * Jianhao - [Tried Image Transfer](https://mjh-interactive-media-art-nyu.blogspot.com/2020/10/assigment-4.html)
 * Vee - [Week 5: Training Neural Networks](http://wp.nyu.edu/abudhabi-vnling/week-5/), [p5 sketch](https://editor.p5js.org/vnling/sketches/o6CIggu6S)
+* Aite - [Week 5](https://medium.com/@ae1383/assignment-4-252c60c9b172)
