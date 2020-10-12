@@ -31,3 +31,4 @@ Post a link to the dataset you found and any notes below!
 * James - [New York Times Comments](https://www.kaggle.com/aashita/nyt-comments) - What kind of people are comfortable letting their opinions known publicly?
 * Tiger - [Indian food](https://www.kaggle.com/nehaprabhavalkar/indian-food-101) - A glance of an average of material and preparation to categorize Indian food
 * Timmy [Forest Cover](https://www.kaggle.com/usforestservice/usfs-fia)
+* Ty - [DIY Neural Network](www.tys.tools/blog/diy-neural-networks)
