@@ -6,3 +6,4 @@
 You are not required to make your posts publicly available, please see [these privacy settings for NYU blogs](https://nyu.service-now.com/sp?id=kb_article&sysparm_article=KB0012245&sys_kb_id=b2ddc9da004aa1002a5d036a271e5f70&spa=1) and use any name or alias below as you see fit.
 * Name - [title blog post](url)
 * Jeanne - [CONVOLUTIONAL NEURAL NETWORKS](https://wp.nyu.edu/tischschoolofthearts-myimablog/convolutional-neural-networks-jeanne/)
+* Eric - [DoodleNet vs SketchRNN](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-6-cnn-and/), [Here's the sketch](https://editor.p5js.org/minicrazymind/sketches/HT434Uh6p)
