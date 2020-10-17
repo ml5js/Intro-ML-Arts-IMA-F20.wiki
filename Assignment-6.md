@@ -7,3 +7,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Name - [title blog post](url)
 * Jeanne - [CONVOLUTIONAL NEURAL NETWORKS](https://wp.nyu.edu/tischschoolofthearts-myimablog/convolutional-neural-networks-jeanne/)
 * Eric - [DoodleNet vs SketchRNN](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-6-cnn-and/), [Here's the sketch](https://editor.p5js.org/minicrazymind/sketches/HT434Uh6p)
+* Timmy - [Webcam + doodlenet](<script src="https://unpkg.com/ml5@0.4.3/dist/ml5.min.js"></script>)
