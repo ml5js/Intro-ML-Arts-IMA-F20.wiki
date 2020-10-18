@@ -9,3 +9,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Eric - [DoodleNet vs SketchRNN](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-6-cnn-and/), [Here's the sketch](https://editor.p5js.org/minicrazymind/sketches/HT434Uh6p)
 * Haneen - [Stories with Quick Draw](https://medium.com/@hf953/stories-with-quick-draw-7851bab6966d), [Sketch](https://editor.p5js.org/haneenfathy/sketches/LZw4NAyXw)
 * Timmy - [Webcam + doodlenet](<script src="https://unpkg.com/ml5@0.4.3/dist/ml5.min.js"></script>)
+* Tiger - [Quick, Draw](https://bubberducky.home.blog/2020/10/18/quick-draw/)
