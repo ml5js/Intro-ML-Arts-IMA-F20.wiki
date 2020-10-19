@@ -17,4 +17,4 @@ You are not required to make your posts publicly available, please see [these pr
 * James- [Assignment 6]( http://wp.nyu.edu/jab1294/2020/10/19/assignment-6/) [Web Cam attempt](https://editor.p5js.org/jamesb/sketches/aKTNcym56)
 * Vee - [Week 7: Quick, Draw!](https://wp.nyu.edu/abudhabi-vnling/week-7/), [p5 Sketch](https://editor.p5js.org/vnling/sketches/RjPUnxMld)
 * Apoorva - [Week 7 Blog Post](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week7BlogPost.md)
-* Jianhao - [Two Canvases](https://mjh-interactive-media-art-nyu.blogspot.com/2020/10/assignment-6.html/)
+* Jianhao - [Two Canvases](https://mjh-interactive-media-art-nyu.blogspot.com/2020/10/assignment-6.html)
