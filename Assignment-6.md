@@ -13,4 +13,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Will - [Week 7 | Visualizing Data & Playing Tricks on Models](https://williammlekush.com/week-7-visualizing-data-playing-tricks-on-models/)
 * Omar - [Week 7: Positive Bias](https://omarouldali.wordpress.com/2020/10/19/week-7-positive-bias/)
 * Aite - [Week 7: DoodleNet](https://medium.com/@ae1383/convolutional-neural-network-ad532aa2e949), [p5 Sketch](https://editor.p5js.org/nohr/sketches/HF8kqCtNP)
-* Name - [Assignment 6]( http://wp.nyu.edu/jab1294/2020/10/19/assignment-6/) [Web Cam attempt](https://editor.p5js.org/jamesb/sketches/aKTNcym56)
+* James- [Assignment 6]( http://wp.nyu.edu/jab1294/2020/10/19/assignment-6/) [Web Cam attempt](https://editor.p5js.org/jamesb/sketches/aKTNcym56)
