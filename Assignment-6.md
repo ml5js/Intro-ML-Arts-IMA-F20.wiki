@@ -11,3 +11,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Timmy - [Webcam + doodlenet](<script src="https://unpkg.com/ml5@0.4.3/dist/ml5.min.js"></script>)
 * Tiger - [Quick, Draw](https://bubberducky.home.blog/2020/10/18/quick-draw/)
 * Will - [Week 7 | Visualizing Data & Playing Tricks on Models](https://williammlekush.com/week-7-visualizing-data-playing-tricks-on-models/)
+* Omar - [Week 7: Positive Bias](https://omarouldali.wordpress.com/2020/10/19/week-7-positive-bias/)
