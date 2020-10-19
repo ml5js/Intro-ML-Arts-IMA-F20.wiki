@@ -12,3 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Tiger - [Quick, Draw](https://bubberducky.home.blog/2020/10/18/quick-draw/)
 * Will - [Week 7 | Visualizing Data & Playing Tricks on Models](https://williammlekush.com/week-7-visualizing-data-playing-tricks-on-models/)
 * Omar - [Week 7: Positive Bias](https://omarouldali.wordpress.com/2020/10/19/week-7-positive-bias/)
+* Aite - [Week 7: DoodleNet] (https://medium.com/@ae1383/convolutional-neural-network-ad532aa2e949), [p5 Sketch] (https://editor.p5js.org/nohr/sketches/HF8kqCtNP)
