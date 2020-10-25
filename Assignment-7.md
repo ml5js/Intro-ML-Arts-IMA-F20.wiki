@@ -10,3 +10,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Will - [Week 8: Asking the Right Quetions](https://williammlekush.com/week-8-asking-the-right-questions/)
 * Timmy - [CharRNN](https://tz1343.medium.com/ml-charrnn-training-e5ce5dd007ad)
 * Haneen - [Week 8: CharRNN](https://haneeen.medium.com/week-7-charrnn-93d889aa64e9)
+* Eric - [CharRNN Superhero Scripts](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-7-rnn/), [Superhero random text](https://minicrazymind.github.io/charRNN/)
