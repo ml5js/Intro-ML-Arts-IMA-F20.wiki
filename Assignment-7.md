@@ -7,3 +7,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Name - [title blog post](url)
 * Vee - [Week 8: Markov Chains, RNNs, and LSTMs](http://wp.nyu.edu/abudhabi-vnling/week-8/)
 * Jeanne - [MARKOV CHAIN](https://wp.nyu.edu/tischschoolofthearts-myimablog/markov-chain-jeanne/)
+* Will - [Week 8: Asking the Right Quetions](https://williammlekush.com/week-8-asking-the-right-questions/)
