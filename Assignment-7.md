@@ -14,3 +14,4 @@ You are not required to make your posts publicly available, please see [these pr
 * James - [Mr. Django Gatsby Wolf]( http://wp.nyu.edu/jab1294/2020/10/25/assignment-7/) [Kanye vs. Kanye](https://editor.p5js.org/jamesb/sketches/FsDYqY0ma)
 * Tiger - [SketchRNN](https://bubberducky.home.blog/2020/10/26/sketch-rnn/)
 * Sydney - [In My DNA](https://sydftx666.wordpress.com/2020/10/26/in-my-dna/), [Markov Drummer](https://editor.p5js.org/Sydftx666/sketches/80y6eFAQA)
+* Apoorva - [Week 8 Blog Post](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week8BlogPost.md)
