@@ -12,6 +12,7 @@ You are not required to make your posts publicly available, please see [these pr
 * Haneen - [Week 8: CharRNN](https://haneeen.medium.com/week-7-charrnn-93d889aa64e9)
 * Eric - [CharRNN Superhero Scripts](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-7-rnn/), [Superhero random text](https://minicrazymind.github.io/charRNN/)
 * James - [Mr. Django Gatsby Wolf]( http://wp.nyu.edu/jab1294/2020/10/25/assignment-7/) [Kanye vs. Kanye](https://editor.p5js.org/jamesb/sketches/FsDYqY0ma)
+* Jianhao - [Reading Response and Markov Chain](https://mjh-interactive-media-art-nyu.blogspot.com/2020/10/assignment-7.html)
 * Tiger - [SketchRNN](https://bubberducky.home.blog/2020/10/26/sketch-rnn/)
 * Sydney - [In My DNA](https://sydftx666.wordpress.com/2020/10/26/in-my-dna/), [Markov Drummer](https://editor.p5js.org/Sydftx666/sketches/80y6eFAQA)
 * Apoorva - [Week 8 Blog Post](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week8BlogPost.md)
