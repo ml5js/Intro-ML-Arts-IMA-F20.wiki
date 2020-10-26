@@ -12,4 +12,4 @@ You are not required to make your posts publicly available, please see [these pr
 * Haneen - [Week 8: CharRNN](https://haneeen.medium.com/week-7-charrnn-93d889aa64e9)
 * Eric - [CharRNN Superhero Scripts](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-7-rnn/), [Superhero random text](https://minicrazymind.github.io/charRNN/)
 * James - [Mr. Django Gatsby Wolf]( http://wp.nyu.edu/jab1294/2020/10/25/assignment-7/) [Kanye vs. Kanye](https://editor.p5js.org/jamesb/sketches/FsDYqY0ma)
-* Tiger - [SketchRNN](https://bubberducky.home.blog/2020/10/26/sketch-rnn/)
+* Tiger - [SketchRNN](https://bubberducky.home.blo/2020/10/26/sketch-rnn/)
