@@ -7,6 +7,7 @@
 * [Assignment 5](Assignment-5)
 * [Assignment 6](Assignment-6)
 * [Assignment 7](Assignment-7)
+* [Assignment 8](Assignment-8)
 
 ## Final
 * TBD
