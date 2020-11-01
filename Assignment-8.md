@@ -1,3 +1,9 @@
+## Instructions
+1. Review [Session 8 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/blob/main/08_runwayml/README.md).
+2. Complete the [assignment as described at the bottom of the Session 8 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/blob/main/08_runwayml/README.md#assignment-due-sunday-nov-1) and post a link to your work below.
+
+### Blog posts (due Nov 1)
+
 * Will - [Week 9 | Trippy, Bru](https://williammlekush.com/will-week-9-trippy-bru/)
 * Eric - [style2paints: The Paintening](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-8-runway-art/)
 * Vee - [Week 9 | AttnGAN: Three green apples and two pink oranges](https://wp.nyu.edu/abudhabi-vnling/week-9/)
