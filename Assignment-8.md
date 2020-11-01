@@ -9,3 +9,4 @@
 * Vee - [Week 9 | AttnGAN: Three green apples and two pink oranges](https://wp.nyu.edu/abudhabi-vnling/week-9/)
 * Haneen - [Week 9 | Landscapes](https://haneeen.medium.com/runwayml-183ed4ac2b6)
 * Timmy - [Super Size Me](https://tz1343.medium.com/srfbn-model-testing-853f679d8a0a)
+* Apoorva - [Week 9 Blog Post](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week9BlogPost.md)
