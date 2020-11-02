@@ -16,3 +16,4 @@
 * Aite - [Week 9 | Tennis Anomaly](https://aitenoria.medium.com/assignment-8-f26f461c68fd)
 * James [Assignment 8](http://wp.nyu.edu/jab1294/2020/11/02/assignment-8/)
 * Cyrus [Assignment 8](https://wp.nyu.edu/shanghai-cyg229/iml-week-8-assignment-runwayml/)
+* Jianhao [Break the Model](https://mjhnyu.wordpress.com/week-8-runwayml/)
