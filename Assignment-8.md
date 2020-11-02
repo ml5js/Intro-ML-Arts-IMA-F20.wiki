@@ -12,3 +12,4 @@
 * Apoorva - [Week 9 Blog Post](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week9BlogPost.md)
 * Tiger [RunwayMl](https://bubberducky.home.blog/2020/11/01/runway-ml/)
 * Jeanne - [RUNWAYML](https://wp.nyu.edu/tischschoolofthearts-myimablog/category/machine-learning/)
+* Aite - [Week 9 | Tennis Anomaly](https://aitenoria.medium.com/assignment-8-f26f461c68fd)
