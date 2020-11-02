@@ -17,4 +17,4 @@
 * James [Assignment 8](http://wp.nyu.edu/jab1294/2020/11/02/assignment-8/)
 * Cyrus [Assignment 8](https://wp.nyu.edu/shanghai-cyg229/iml-week-8-assignment-runwayml/)
 * Jianhao [Break the Model](https://mjhnyu.wordpress.com/week-8-runwayml/)
-* Omar [Week9: Runway & style2paints] https://wordpress.com/post/omarouldali.wordpress.com/183
+* Omar [Week9: Runway & style2paints] (https://wordpress.com/post/omarouldali.wordpress.com/183)
