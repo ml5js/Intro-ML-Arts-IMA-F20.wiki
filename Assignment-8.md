@@ -13,4 +13,4 @@
 * Tiger [RunwayMl](https://bubberducky.home.blog/2020/11/01/runway-ml/)
 * Jeanne - [RUNWAYML](https://wp.nyu.edu/tischschoolofthearts-myimablog/category/machine-learning/)
 * Aite - [Week 9 | Tennis Anomaly](https://aitenoria.medium.com/assignment-8-f26f461c68fd)
-* James [Week 9](http://wp.nyu.edu/jab1294/2020/11/02/assignment-9/)
+* James [Assignment 8](http://wp.nyu.edu/jab1294/2020/11/02/assignment-8/)
