@@ -4,4 +4,4 @@
 
 ### Blog posts (due Nov 1)
 
-Will - [Week 10 | Generating Crazy Textures](https://williammlekush.com/will-week-10-generating-crazy-textures/) - [Glitch Code](https://glitch.com/edit/#!/fluoridated-outstanding-snowdrop)
+Will - [Week 10 | Generating Crazy Textures](https://williammlekush.com/will-week-10-generating-crazy-textures/), [Glitch Code](https://glitch.com/edit/#!/fluoridated-outstanding-snowdrop)
