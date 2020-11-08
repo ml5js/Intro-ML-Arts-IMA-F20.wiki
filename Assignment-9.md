@@ -1,6 +1,6 @@
 ## Instructions
-1. Review [Session 8 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/blob/main/08_runwayml/README.md).
-2. Complete the [assignment as described at the bottom of the Session 8 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/blob/main/08_runwayml/README.md#assignment-due-sunday-nov-1) and post a link to your work below.
+1. Review [Session 9 materials](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/blob/main/09_runwayml/README.md).
+2. Complete the [assignment as described at the bottom of the Session 8 page](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/blob/main/09_runwayml/README.md#assignment-due-sunday-nov-8) and post a link to your work below.
 
 ### Blog posts (due Nov 8)
 * Will - [Week 10 | Generating Crazy Textures](https://williammlekush.com/will-week-10-generating-crazy-textures/), [Glitch Code](https://glitch.com/edit/#!/fluoridated-outstanding-snowdrop)
