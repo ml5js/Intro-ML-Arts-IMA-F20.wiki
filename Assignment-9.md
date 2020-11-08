@@ -5,3 +5,4 @@
 ### Blog posts (due Nov 1)
 
 Will - [Week 10 | Generating Crazy Textures](https://williammlekush.com/will-week-10-generating-crazy-textures/), [Glitch Code](https://glitch.com/edit/#!/fluoridated-outstanding-snowdrop)
+Omar- [Week 10 | style2paints, p5 & glitch](https://omarouldali.wordpress.com/2020/11/08/week-10-style2paints-p5-glitch/)
