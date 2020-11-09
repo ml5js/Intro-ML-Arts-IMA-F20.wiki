@@ -13,3 +13,4 @@
 * Tiger - [StyleGAN + Glitch](https://bubberducky.home.blog/2020/11/09/glitch-runwayml/)
 * Sydney - [Yummy but Moldy](https://sydftx666.wordpress.com/2020/11/09/pizza-but-moldy/)
 * Jianhao - [Model2Model](https://mjhnyu.wordpress.com/2020/11/09/webcam-to-edgedetection-to-autocoloring/)
+* Apoorva - [Week 10 Blog Post](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week10BlogPost.md)
