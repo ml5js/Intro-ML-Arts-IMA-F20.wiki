@@ -11,4 +11,4 @@
 * Eric - [Runway ML training](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-9-runway-ml-part-2/)
 * James - [Assignment 9](http://wp.nyu.edu/jab1294/2020/11/09/assignment-9/), [code](https://glitch.com/edit/#!/join/0dfe9d26-1a3f-406f-ab5b-a373f274ddce)
 * Tiger - [StyleGAN + Glitch](https://bubberducky.home.blog/2020/11/09/glitch-runwayml/)
-* Sydney - [Pizza but Moldy](https://sydftx666.wordpress.com/2020/11/09/pizza-but-moldy/)
+* Sydney - [Yummy but Moldy](https://sydftx666.wordpress.com/2020/11/09/pizza-but-moldy/)
