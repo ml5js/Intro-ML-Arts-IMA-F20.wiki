@@ -6,4 +6,5 @@
 * Will - [Week 10 | Generating Crazy Textures](https://williammlekush.com/will-week-10-generating-crazy-textures/), [Glitch Code](https://glitch.com/edit/#!/fluoridated-outstanding-snowdrop)
 * Omar- [Week 10: style2paints, p5 & glitch](https://omarouldali.wordpress.com/2020/11/08/week-10-style2paints-p5-glitch/), [Glitch](https://glitch.com/~sketch2paint)
 * Timmy - [Week 10 Model ](https://tz1343.medium.com/misadventures-of-hosting-a-model-outside-of-p5-2a133d9d79cc)[Code ](https://github.com/yetiblue/ML/blob/main/upscale.vue)
-* Vee - [Week 10](https://wp.nyu.edu/abudhabi-vnling/week-10/), [Code](https://glitch.com/edit/#!/ionian-amethyst-papyrus)
+* Vee - [Week 10](https://wp.nyu.edu/abudhabi-vnling/week-10/), [Code](https://glitch.com/edit/#!/ionian-amethyst-papyrus)'
+* Jeanne - [Week 10 - RunwayML + p5.js](http://wp.nyu.edu/tischschoolofthearts-myimablog/runwayml-p5-js/), [Code](https://glitch.com/edit/#!/shade-abounding-windscreen?path=public%2Fsketch.js%3A1%3A0)
