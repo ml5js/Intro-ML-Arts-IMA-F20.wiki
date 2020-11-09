@@ -10,6 +10,6 @@
 * Jeanne - [Week 10 - RunwayML + p5.js](http://wp.nyu.edu/tischschoolofthearts-myimablog/runwayml-p5-js/), [Code](https://glitch.com/edit/#!/shade-abounding-windscreen?path=public%2Fsketch.js%3A1%3A0)
 * Eric - [Runway ML training](https://wp.nyu.edu/enfinity/intro-to-ml-assignment-9-runway-ml-part-2/)
 * James - [Assignment 9](http://wp.nyu.edu/jab1294/2020/11/09/assignment-9/), [code](https://glitch.com/edit/#!/join/0dfe9d26-1a3f-406f-ab5b-a373f274ddce)
-* Jianhao - [Model2Model](https://mjhnyu.wordpress.com/2020/11/09/webcam-to-edgedetection-to-autocoloring/)
 * Tiger - [StyleGAN + Glitch](https://bubberducky.home.blog/2020/11/09/glitch-runwayml/)
 * Sydney - [Yummy but Moldy](https://sydftx666.wordpress.com/2020/11/09/pizza-but-moldy/)
+* Jianhao - [Model2Model](https://mjhnyu.wordpress.com/2020/11/09/webcam-to-edgedetection-to-autocoloring/)
