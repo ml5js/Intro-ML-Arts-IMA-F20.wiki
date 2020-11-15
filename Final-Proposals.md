@@ -4,7 +4,7 @@
 
 ## Monday, 11/16
 * Name -- [blog title](post url), [slides title](slides url)
-* Timmy -
+* Timmy - [Proposal](https://tz1343.medium.com/project-proposal-d4e2cd4e7020)[Ocean cleanup](https://docs.google.com/presentation/d/1UwwC0WKkJLQDZaZEw636VxAfrLhZjM11zY75kZPPdHE/edit?usp=sharing)
 * Vee - [The Imitation Game](http://wp.nyu.edu/abudhabi-vnling/final-project-proposal/), [slides](https://docs.google.com/presentation/d/1aRaslu1m9XDCvGUJvPe082Sl363UWMZKcvO9N_-9WPw/edit?usp=sharing)
 * James -
 * Will -
