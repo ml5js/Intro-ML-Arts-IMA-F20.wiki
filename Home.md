@@ -11,7 +11,7 @@
 * [Assignment 9](Assignment-9)
 
 ## Final
-* TBD
+* [Final Proposals](Final-Proposals)
 
 ## Other
 * [p5 and other related resources](p5-resources) 
