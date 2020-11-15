@@ -5,7 +5,7 @@
 ## Monday, 11/16
 * Name -- [blog title](post url), [slides title](slides url)
 * Timmy -
-* Vee -
+* Vee - [The Imitation Game](http://wp.nyu.edu/abudhabi-vnling/final-project-proposal/), [slides](https://docs.google.com/presentation/d/1aRaslu1m9XDCvGUJvPe082Sl363UWMZKcvO9N_-9WPw/edit?usp=sharing)
 * James -
 * Will -
 * Sydney -
