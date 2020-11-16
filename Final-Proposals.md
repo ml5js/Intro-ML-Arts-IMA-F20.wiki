@@ -1,5 +1,5 @@
 ## Instructions
-1. Review the [Final Project Proposal Guidelinees](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/tree/main/final).
+1. Review the [Final Project Proposal Guidelines](https://github.com/ml5js/Intro-ML-Arts-IMA-F20/tree/main/final).
 2. Link to your blog post and slides (due by your class presentation time below).
 
 ## Monday, 11/16
