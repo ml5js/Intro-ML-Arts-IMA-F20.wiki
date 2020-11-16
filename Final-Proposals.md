@@ -9,7 +9,7 @@
 * James - [Project Proposal](http://wp.nyu.edu/jab1294/2020/11/16/project-proposal/), [Package Check](https://docs.google.com/presentation/d/1MX4pL9Niouetdxeyz2jgQ68rKKPSY1p6dMQcv3D6kWo/edit)
 ***
 
-* Will - [Wiggly Identities](https://williammlekush.com/will-week-11-final-project/),[Slides](https://docs.google.com/presentation/d/1ezY42zZg2DqOTiVSvMXljBF895dvCh6FfB-J4ZAssDY/edit?usp=sharing)
+* Will - [Wiggly Identities](https://williammlekush.com/will-week-11-final-project/), [Slides](https://docs.google.com/presentation/d/1ezY42zZg2DqOTiVSvMXljBF895dvCh6FfB-J4ZAssDY/edit?usp=sharing)
 * Sydney -
 * Apoorva -
 * Eric -
