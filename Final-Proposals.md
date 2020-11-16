@@ -8,7 +8,7 @@
 * Vee - [The Imitation Game](http://wp.nyu.edu/abudhabi-vnling/final-project-proposal/), [slides](https://docs.google.com/presentation/d/1aRaslu1m9XDCvGUJvPe082Sl363UWMZKcvO9N_-9WPw/edit?usp=sharing)
 * James - [Project Proposal](http://wp.nyu.edu/jab1294/2020/11/16/project-proposal/), [Package Check](https://docs.google.com/presentation/d/1MX4pL9Niouetdxeyz2jgQ68rKKPSY1p6dMQcv3D6kWo/edit)
 * Will - [Wiggly Identities](https://williammlekush.com/will-week-11-final-project/), [Slides](https://docs.google.com/presentation/d/1ezY42zZg2DqOTiVSvMXljBF895dvCh6FfB-J4ZAssDY/edit?usp=sharing)
-* Sydney - [ML Studios](https://sydftx666.wordpress.com/2020/11/16/ml-studios/)
+* Sydney - [ML Studios](https://sydftx666.wordpress.com/2020/11/16/ml-studios/), [Slides](https://docs.google.com/presentation/d/1dUnpOL78lPl4CldDLoQ7ZZnSeHaJRtPwVAbfigWHbKk/edit?usp=sharing)
 * Apoorva - [Rhythm Games for Everyone](https://github.com/apoorvaramak/MLfortheArts/blob/master/FinalProposal.md)
 * Eric -
 
