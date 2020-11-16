@@ -6,7 +6,7 @@
 * Name -- [blog title](post url), [slides title](slides url)
 * Timmy - [Proposal](https://tz1343.medium.com/project-proposal-d4e2cd4e7020)[Ocean cleanup](https://docs.google.com/presentation/d/1UwwC0WKkJLQDZaZEw636VxAfrLhZjM11zY75kZPPdHE/edit?usp=sharing) 
 * Vee - [The Imitation Game](http://wp.nyu.edu/abudhabi-vnling/final-project-proposal/), [slides](https://docs.google.com/presentation/d/1aRaslu1m9XDCvGUJvPe082Sl363UWMZKcvO9N_-9WPw/edit?usp=sharing)
-* James - [Project Proposal](http://wp.nyu.edu/jab1294/2020/11/16/project-proposal/)[Package Check](https://docs.google.com/presentation/d/1MX4pL9Niouetdxeyz2jgQ68rKKPSY1p6dMQcv3D6kWo/edit)
+* James - [Project Proposal](http://wp.nyu.edu/jab1294/2020/11/16/project-proposal/), [Package Check](https://docs.google.com/presentation/d/1MX4pL9Niouetdxeyz2jgQ68rKKPSY1p6dMQcv3D6kWo/edit)
 ***
 
 * Will -
