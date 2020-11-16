@@ -10,7 +10,7 @@
 * Will - [Wiggly Identities](https://williammlekush.com/will-week-11-final-project/), [Slides](https://docs.google.com/presentation/d/1ezY42zZg2DqOTiVSvMXljBF895dvCh6FfB-J4ZAssDY/edit?usp=sharing)
 * Sydney - [ML Studios](https://sydftx666.wordpress.com/2020/11/16/ml-studios/), [Slides](https://docs.google.com/presentation/d/1dUnpOL78lPl4CldDLoQ7ZZnSeHaJRtPwVAbfigWHbKk/edit?usp=sharing)
 * Apoorva - [Rhythm Games for Everyone](https://github.com/apoorvaramak/MLfortheArts/blob/master/FinalProposal.md)
-* Eric -
+* Eric - [Pixel Art Gen](https://docs.google.com/presentation/d/1ZNBwCB7KjfiAAZPkP768EPjcXjIc6LHNqtBNJJ1u05M/edit?usp=sharing)
 
 ## Wednesday, 11/18
 * Name -- [blog title](post url), [slides title](slides url)
