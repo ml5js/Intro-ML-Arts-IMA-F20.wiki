@@ -20,7 +20,7 @@
 * Omar -
 * Aite
 * Tiger -
-* Jeanne - [blog title](post url), [AI Card Counter](https://docs.google.com/presentation/d/1l00l6xpRLu3HC8CDEmeG3I9URWpWpmJD0hzmzzVHKrI/edit#slide=id.ga2ac1ac0b6_0_0)
+* Jeanne - [Abstract](http://wp.nyu.edu/tischschoolofthearts-myimablog/ai-card-counter-abstract/), [AI Card Counter Slides](https://docs.google.com/presentation/d/1l00l6xpRLu3HC8CDEmeG3I9URWpWpmJD0hzmzzVHKrI/edit#slide=id.ga2ac1ac0b6_0_0)
 * Jianhao -
 
 
