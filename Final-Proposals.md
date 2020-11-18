@@ -18,7 +18,7 @@
 * Haneen -[Recipes](https://haneeen.medium.com/final-project-proposal-c3af5130953c), [Slides](https://docs.google.com/presentation/d/1JSwUxv-30oSbtrNdV8BtlqI89IFIDJ-aPSyL4hnl-9o/edit#slide=id.g578575d214_3_39)
 * Cyrus
 * Omar -
-* Aite
+* Aite - [Easy Music](https://docs.google.com/presentation/d/1BEueeo8ylL5k-i1YeikWrWDzecJBpQL7R8T00ouyzH0/edit#slide=id.gc6f83aa91_0_50)
 * Tiger - [Mirror](https://bubberducky.home.blog/2020/11/18/mirror-mirror-on-the-wall/), [Slides](https://docs.google.com/presentation/d/10DK6C3L4ns80kf0lFusmOurgNAQqAYAUwlrTy2P8MI4/edit#slide=id.ga249f8bbf5_0_15)
 * Jeanne - [Abstract](http://wp.nyu.edu/tischschoolofthearts-myimablog/ai-card-counter-abstract/), [AI Card Counter Slides](https://docs.google.com/presentation/d/1l00l6xpRLu3HC8CDEmeG3I9URWpWpmJD0hzmzzVHKrI/edit#slide=id.ga2ac1ac0b6_0_0)
 * Jianhao -
