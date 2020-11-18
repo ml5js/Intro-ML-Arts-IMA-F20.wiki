@@ -14,7 +14,7 @@
 
 ## Wednesday, 11/18
 * Name -- [blog title](post url), [slides title](slides url)
-* Ty -
+* Ty - [ML Radio](https://www.tys.tools/blog/ml-radio), [Slides](https://docs.google.com/presentation/d/1FV6dBdU5eceMZ-iGbEz9w5ey3T2Y8FPb9L9TUvJalAo/edit?usp=sharing)
 * Haneen -
 * Cyrus
 * Omar -
