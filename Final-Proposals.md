@@ -19,7 +19,7 @@
 * Cyrus
 * Omar -
 * Aite
-* Tiger - [Mirror](https://bubberducky.home.blog/2020/11/18/mirror-mirror-on-the-wall/)
+* Tiger - [Mirror](https://bubberducky.home.blog/2020/11/18/mirror-mirror-on-the-wall/), [Slides](https://docs.google.com/presentation/d/10DK6C3L4ns80kf0lFusmOurgNAQqAYAUwlrTy2P8MI4/edit#slide=id.ga249f8bbf5_0_15)
 * Jeanne - [Abstract](http://wp.nyu.edu/tischschoolofthearts-myimablog/ai-card-counter-abstract/), [AI Card Counter Slides](https://docs.google.com/presentation/d/1l00l6xpRLu3HC8CDEmeG3I9URWpWpmJD0hzmzzVHKrI/edit#slide=id.ga2ac1ac0b6_0_0)
 * Jianhao -
 
