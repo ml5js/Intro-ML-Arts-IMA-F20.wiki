@@ -16,4 +16,5 @@ You are not required to make your posts publicly available, please see [these pr
 * Sydney - [In My DNA](https://sydftx666.wordpress.com/2020/10/26/in-my-dna/), [Markov Drummer](https://editor.p5js.org/Sydftx666/sketches/80y6eFAQA)
 * Apoorva - [Week 8 Blog Post](https://github.com/apoorvaramak/MLfortheArts/blob/master/Week8BlogPost.md)
 * Jianhao - [Reading Response and Markov Chain](https://mjh-interactive-media-art-nyu.blogspot.com/2020/10/assignment-7.html)
-* Omar - [Week 8: Markov chains, ethical AI](https://omarouldali.wordpress.com/2020/11/01/week-8-markov-chains-ethical-ai/)
+* Omar - [Week 8: Markov chains, ethical AI](https://omarouldali.wordpress.com/2020/11/01/week-8-markov-chains-ethical-ai/) 
+* Aite - [Week 8](https://aitenoria.medium.com/assignment-7-19ac87a70216),[code](https://editor.p5js.org/nohr/sketches/xBtA3ocpp)
