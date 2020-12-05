@@ -4,6 +4,21 @@
 
 ## Monday, 12/7
 * Name -- [title](url)
+* 10:18 - Timmy - 
+* 10:27 - Vee -
+* 10:36 - Will
+* 10:45 - Sydney - 
+* 10:54 - Apoorva -
+* 11:03 - Eric - 
+* 11:12 - Jeanne - 
+* 11:21 - Omar -
 
-## Wednesday, 12/9
+## Wednesday, 11/18
 * Name -- [title](url)
+* Ty - 
+* Haneen -
+* Cyrus
+* Jianhao - 
+* Aite -
+* Tiger - 
+* James - 
