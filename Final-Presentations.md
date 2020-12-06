@@ -4,17 +4,18 @@
 
 ## Monday, 12/7
 * Time: Name -- [title](url)
-* 10:18: Timmy - 
-* 10:27: Vee -
-* 10:36: Will
-* 10:45: Sydney - 
-* 10:54: Apoorva -
-* 11:03: Eric - 
-* 11:12: Jeanne - 
-* 11:21: Omar -
+* 10:15: Hello 👋
+* 10:25: Timmy - 
+* 10:35: Vee -
+* 10:45: Will
+* 10:55: Apoorva -
+* 11:05: Eric - 
+* 11:15: Jeanne - 
+* 11:25: Omar -
 
 ## Wednesday, 11/18
 * Name -- [title](url)
+* Sydney - 
 * Ty - 
 * Haneen -
 * Cyrus
