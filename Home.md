@@ -12,7 +12,7 @@
 
 ## Final
 * [Final Proposals](Final-Proposals)
-* [Final Proposals](Final-Presentations)
+* [Final Presentations](Final-Presentations)
 
 ## Other
 * [p5 and other related resources](p5-resources) 
