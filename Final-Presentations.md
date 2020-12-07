@@ -10,16 +10,17 @@
 * 10:45: Will
 * 10:55: Apoorva -
 * 11:05: Eric - 
-* 11:15: Jeanne - 
-* 11:25: Omar -
+* 11:15: Omar -
 
 ## Wednesday, 11/18
 * Name -- [title](url)
 * Sydney - 
+* Jeanne - 
 * Ty - 
 * Haneen -
-* Cyrus
+* Cyrus -
 * Jianhao - 
 * Aite -
 * Tiger - 
 * James - 
+
