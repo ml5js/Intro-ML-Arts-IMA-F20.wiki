@@ -7,10 +7,10 @@
 * 10:15: Hello 👋
 * 10:25: Timmy - 
 * 10:35: Vee -
-* 10:45: Will
-* 10:55: Apoorva - [Rhythm Games for Everyone](https://github.com/apoorvaramak/MLfortheArts/blob/master/FinalProject.md)
-* 11:05: Eric - [Pixel Art Generator](https://wp.nyu.edu/enfinity/intro-to-ml-for-arts-final-project/)
-* 11:15: Omar - [Series Recommender](https://editor.p5js.org/soablackwhite/sketches/CAvTniYkN)
+* 10:55: Will
+* 11:05: Apoorva - [Rhythm Games for Everyone](https://github.com/apoorvaramak/MLfortheArts/blob/master/FinalProject.md)
+* 11:15: Eric - [Pixel Art Generator](https://wp.nyu.edu/enfinity/intro-to-ml-for-arts-final-project/)
+* 11:25: Omar - [Series Recommender](https://editor.p5js.org/soablackwhite/sketches/CAvTniYkN)
 
 ## Wednesday, 11/18
 * Name -- [title](url)
