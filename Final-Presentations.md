@@ -8,7 +8,7 @@
 * 10:25: Timmy - 
 * 10:35: Vee -
 * 10:45: Will
-* 10:55: Apoorva -
+* 10:55: Apoorva - [Rhythm Games for Everyone](https://github.com/apoorvaramak/MLfortheArts/blob/master/FinalProject.md)
 * 11:05: Eric - 
 * 11:15: Omar -
 
