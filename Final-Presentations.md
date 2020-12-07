@@ -10,7 +10,7 @@
 * 10:45: Will
 * 10:55: Apoorva - [Rhythm Games for Everyone](https://github.com/apoorvaramak/MLfortheArts/blob/master/FinalProject.md)
 * 11:05: Eric - 
-* 11:15: Omar -
+* 11:15: Omar - [Series Recommender](https://editor.p5js.org/soablackwhite/sketches/CAvTniYkN)
 
 ## Wednesday, 11/18
 * Name -- [title](url)
