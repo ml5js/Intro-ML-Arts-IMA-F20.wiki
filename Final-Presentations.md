@@ -6,7 +6,7 @@
 * Time: Name -- [title](url)
 * 10:15: Hello 👋
 * 10:25: Timmy - 
-* 10:35: Vee -
+* 10:35: Vee - [The Imitation Game](http://imitation-game.herokuapp.com/), [Documentation](https://wp.nyu.edu/abudhabi-vnling/final-docs/)
 * 10:55: Will
 * 11:05: Apoorva - [Rhythm Games for Everyone](https://github.com/apoorvaramak/MLfortheArts/blob/master/FinalProject.md)
 * 11:15: Eric - [Pixel Art Generator](https://wp.nyu.edu/enfinity/intro-to-ml-for-arts-final-project/)
