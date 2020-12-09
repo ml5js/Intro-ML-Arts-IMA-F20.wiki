@@ -14,13 +14,14 @@
 
 ## Wednesday, 11/18
 * Name -- [title](url)
-* Sydney - 
-* Jeanne - 
-* Ty - 
-* Haneen -
-* Cyrus -
-* Jianhao - 
-* Aite -
-* Tiger - [ML Blinds](https://wordpress.com/post/bubberducky.home.blog/720)
-* James - 
+* 10:15: Hello 👋
+* 10:20: Sydney - 
+* 10:29: Jeanne - 
+* 10:38: Ty - 
+* 10:47: Haneen -
+* 10:58: Cyrus -
+* 11:07: Jianhao - 
+* 11:16: Aite -
+* 11:25: Tiger - [ML Blinds](https://wordpress.com/post/bubberducky.home.blog/720)
+* 11:34: James - 
 
