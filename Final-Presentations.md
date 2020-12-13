@@ -7,7 +7,7 @@
 * 10:15: Hello 👋
 * 10:25: Timmy - [Ocean Cleanup](https://tz1343.medium.com/intro-to-ml-final-documentation-9f341d94a0b9)
 * 10:35: Vee - [The Imitation Game](http://imitation-game.herokuapp.com/), [Documentation](https://wp.nyu.edu/abudhabi-vnling/final-docs/)
-* 10:55: Will
+* 10:55: Will - [homo per machina](https://williammlekush.com/homo-per-machina/)
 * 11:05: Apoorva - [Rhythm Games for Everyone](https://github.com/apoorvaramak/MLfortheArts/blob/master/FinalProject.md)
 * 11:15: Eric - [Pixel Art Generator](https://wp.nyu.edu/enfinity/intro-to-ml-for-arts-final-project/)
 * 11:25: Omar - [Series Recommender](https://editor.p5js.org/soablackwhite/sketches/CAvTniYkN)
