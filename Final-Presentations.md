@@ -23,5 +23,5 @@
 * 11:07: Jianhao - 
 * 11:16: Aite -
 * 11:25: Tiger - [ML Blinds](https://wordpress.com/post/bubberducky.home.blog/720)
-* 11:34: James - 
+* 11:34: James - [ML FInal Documentation](http://wp.nyu.edu/jab1294/2020/12/14/final-project-for-ml/)
 
