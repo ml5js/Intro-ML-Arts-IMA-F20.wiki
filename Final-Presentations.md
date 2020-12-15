@@ -10,7 +10,7 @@
 * 10:55: Will - [homo per machina](https://williammlekush.com/homo-per-machina/)
 * 11:05: Apoorva - [Rhythm Games for Everyone](https://github.com/apoorvaramak/MLfortheArts/blob/master/FinalProject.md)
 * 11:15: Eric - [Pixel Art Generator](https://wp.nyu.edu/enfinity/intro-to-ml-for-arts-final-project/)
-* 11:25: Omar - [Series/Movie Recommender](https://omarouldali.wordpress.com/2020/12/15/final-project-movie-recommender/), [Glitch](https://recommender.glitch.me/) 
+* 11:25: Omar - [Series/Movie Recommender](https://omarouldali.wordpress.com/2020/12/15/final-project-movie-recommender/), [Glitch](https://recommender.glitch.me/), [If you like Education and want to learn about Medrasty](https://docs.google.com/document/d/1iZQCzEekIHvZ52Fq4Nwk7k1E3VbQBazKQOS-l-ES_9M/edit?usp=sharing
 
 ## Wednesday, 11/18
 * Name -- [title](url)
