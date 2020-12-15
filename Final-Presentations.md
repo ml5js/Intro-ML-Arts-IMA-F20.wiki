@@ -17,7 +17,7 @@
 * 10:15: Hello 👋
 * 10:20: Sydney - 
 * 10:29: Jeanne - [Card Counter](https://wp.nyu.edu/tischschoolofthearts-myimablog/card-counter/)
-* 10:38: Ty - 
+* 10:38: Ty -  [MLRadio](www.tys.tools/blog/ml-radio-final-documentation)
 * 10:47: Haneen - [AI Recipes](https://haneeen.medium.com/ai-recipes-ebce3339850f)
 * 10:58: Cyrus -
 * 11:07: Jianhao - 
