@@ -19,7 +19,7 @@
 * 10:29: Jeanne - [Card Counter](https://wp.nyu.edu/tischschoolofthearts-myimablog/card-counter/)
 * 10:38: Ty -  [MLRadio](https://www.tys.tools/blog/ml-radio-final-documentation)
 * 10:47: Haneen - [AI Recipes](https://haneeen.medium.com/ai-recipes-ebce3339850f)
-* 10:58: Cyrus -
+* 10:58: Cyrus - [PoseNet Tennis Analysis](https://wp.nyu.edu/shanghai-cyg229/final-project-documentation-posenet-tennis-analysis/)
 * 11:07: Jianhao - [TrashML](https://mjhnyu.wordpress.com/2020/12/15/final-documentation-trashml/)
 * 11:16: Aite - [Easy Music](https://aitenoria.medium.com/easy-music-c67dce1d79b4)
 * 11:25: Tiger - [ML Blinds](https://wordpress.com/post/bubberducky.home.blog/720)
