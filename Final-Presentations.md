@@ -15,7 +15,7 @@
 ## Wednesday, 11/18
 * Name -- [title](url)
 * 10:15: Hello 👋
-* 10:20: Sydney - 
+* 10:20: Sydney - [Music Style Generator](https://sydftx666.wordpress.com/2020/12/18/musical-style-generator-research/)
 * 10:29: Jeanne - [Card Counter](https://wp.nyu.edu/tischschoolofthearts-myimablog/card-counter/)
 * 10:38: Ty -  [MLRadio](https://www.tys.tools/blog/ml-radio-final-documentation)
 * 10:47: Haneen - [AI Recipes](https://haneeen.medium.com/ai-recipes-ebce3339850f)
