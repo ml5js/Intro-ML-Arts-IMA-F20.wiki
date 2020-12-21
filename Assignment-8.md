@@ -18,3 +18,4 @@
 * Cyrus [Assignment 8](https://wp.nyu.edu/shanghai-cyg229/iml-week-8-assignment-runwayml/)
 * Jianhao [Break the Model](https://mjhnyu.wordpress.com/week-8-runwayml/)
 * Omar - [Week 9: Runway & style2paints](https://omarouldali.wordpress.com/2020/11/02/week-9-runway-style2paint/)
+* Ty - [Week 9 Deep Privacy](https://www.tys.tools/blog/deep-privacy-runwayml)
